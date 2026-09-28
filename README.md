@@ -37,6 +37,5 @@
 
 <h3 align="left">📊 GitHub Stats:</h3>
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Avis1229&show_icons=true&theme=radical" alt="Avis1229 Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Avis1229&theme=radical" alt="Avis1229 Streak" />
 </p>
